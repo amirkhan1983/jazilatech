@@ -33,6 +33,7 @@
       ["phone", "Phone"],
       ["email", "Email"],
       ["city", "City"],
+      ["country", "Country"],
       ["service", "Service"],
       ["budget", "Budget"],
       ["message", "Requirement"]
@@ -107,6 +108,7 @@
       phone: value(form, "phone"),
       email: value(form, "email"),
       city: value(form, "city"),
+      country: value(form, "country"),
       service: value(form, "service"),
       budget: value(form, "budget"),
       message: value(form, "message"),
