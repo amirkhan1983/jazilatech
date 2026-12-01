@@ -1,9 +1,10 @@
+# NOTE: the live site is hosted on GitHub Pages, which ignores this file.
+# These rules are kept only for a future move to Apache hosting.
 RewriteEngine On
-RewriteCond %{HTTP_HOST} ^unisajlegal.com\.com [NC]
-RewriteCond %{SERVER_PORT} 80
-RewriteRule ^(.*)$ https://unisajlegal.com/$1 [R,L]
 
 # Old Delhi NCR location pages -> worldwide service page
 RewriteRule ^it-company-delhi-ncr\.html$ /it-services-worldwide.html [R=301,L]
 RewriteRule ^software-company-noida\.html$ /it-services-worldwide.html [R=301,L]
 RewriteRule ^software-company-gurugram\.html$ /it-services-worldwide.html [R=301,L]
+RewriteRule ^app-development\.html$ /mobile-app-development.html [R=301,L]
+RewriteRule ^software-services\.html$ /software-development.html [R=301,L]

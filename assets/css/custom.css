@@ -489,3 +489,147 @@
     font-size: 21px;
   }
 }
+
+/* ---------- Footer quick links ---------- */
+.jz-footer-links {
+  font-size: 14px;
+  margin: 12px 0 18px;
+  color: #c9d1e6;
+}
+
+.jz-footer-links a {
+  color: #fff;
+}
+
+.jz-footer-links a:hover {
+  color: var(--theme-color, #0E5AF2);
+}
+
+/* ---------- Blog articles ---------- */
+.jz-article {
+  font-size: 17px;
+  line-height: 1.8;
+  color: #4a5160;
+}
+
+.jz-article h2 {
+  font-size: 28px;
+  margin: 40px 0 14px;
+}
+
+.jz-article h3 {
+  font-size: 21px;
+  margin: 28px 0 10px;
+}
+
+.jz-article ul,
+.jz-article ol {
+  padding-left: 22px;
+  margin-bottom: 20px;
+}
+
+.jz-article li {
+  margin-bottom: 8px;
+}
+
+.jz-article .jz-meta {
+  font-size: 14px;
+  color: var(--body-color, #878D97);
+  margin-bottom: 24px;
+}
+
+.jz-article table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 10px 0 24px;
+  font-size: 15px;
+}
+
+.jz-article th,
+.jz-article td {
+  border: 1px solid #dfe3ec;
+  padding: 10px 12px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.jz-article th {
+  background: var(--smoke-color, #EFF1F5);
+  color: var(--title-color, #1A1A1A);
+}
+
+.jz-table-wrap {
+  overflow-x: auto;
+}
+
+.jz-sidebar {
+  position: sticky;
+  top: 110px;
+}
+
+.jz-sidebar .jz-card {
+  height: auto;
+  margin-bottom: 24px;
+}
+
+.jz-sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.jz-sidebar li {
+  padding: 8px 0;
+  border-bottom: 1px solid #e6e9f0;
+}
+
+.jz-sidebar li:last-child {
+  border-bottom: 0;
+}
+
+/* ---------- Case studies ---------- */
+.jz-case {
+  background: var(--white-color, #fff);
+  border-radius: 8px;
+  box-shadow: 0 16px 47px rgba(78, 111, 178, 0.08);
+  padding: 36px 32px;
+  margin-bottom: 32px;
+}
+
+.jz-case__tag {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  color: var(--theme-color, #0E5AF2);
+  background: var(--secondary-color, #EEF2FB);
+  border-radius: 20px;
+  padding: 4px 12px;
+  margin-bottom: 12px;
+}
+
+.jz-case h2,
+.jz-case h3.jz-case__title {
+  font-size: 26px;
+  margin-bottom: 12px;
+}
+
+.jz-case h3 {
+  font-size: 18px;
+  margin: 20px 0 8px;
+}
+
+.jz-case .jz-chips {
+  margin-top: 8px;
+}
+
+@media (max-width: 575px) {
+  .jz-case {
+    padding: 24px 18px;
+  }
+
+  .jz-article h2 {
+    font-size: 24px;
+  }
+}
