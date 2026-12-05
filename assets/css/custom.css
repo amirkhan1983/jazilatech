@@ -728,3 +728,23 @@
     font-size: 13px;
   }
 }
+
+/* Header: keep a clear gap between the logo and the "Call Us" block */
+.menu-top .header-logo {
+  padding-right: 24px;
+}
+
+.menu-top .header-info:nth-child(2) {
+  margin-left: 24px;
+}
+
+@media (max-width: 575px) {
+  .menu-top .header-logo {
+    padding-right: 12px;
+  }
+
+  .menu-top .header-info:nth-child(2) {
+    margin-left: 12px;
+    padding-left: 0;
+  }
+}
