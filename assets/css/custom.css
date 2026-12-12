@@ -369,6 +369,19 @@
   margin: 12px 0 0;
 }
 
+.jz-form-wa {
+  margin: 16px 0 0;
+}
+
+.jz-form-wa i {
+  color: #1f9d55;
+}
+
+.jz-form-wa a {
+  font-weight: 600;
+  white-space: nowrap;
+}
+
 .jz-form-status {
   margin: 12px 0 0;
   font-weight: 500;
