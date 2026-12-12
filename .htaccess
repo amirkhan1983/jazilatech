@@ -9,3 +9,4 @@ RewriteRule ^software-company-gurugram\.html$ /it-services-worldwide.html [R=301
 RewriteRule ^app-development\.html$ /mobile-app-development.html [R=301,L]
 RewriteRule ^software-services\.html$ /software-development.html [R=301,L]
 RewriteRule ^computert-training\.html$ /computer-training.html [R=301,L]
+RewriteRule ^digital-marketing\.html$ /computer-training.html [R=301,L]
